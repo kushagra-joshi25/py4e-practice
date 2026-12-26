@@ -6,7 +6,7 @@
 
 > **One cell a day keeps the `SyntaxError` away.**
 
-Daily Python practice, structured notes, and hands-on exercises following the **University of Michigan's *Python for Everybody* (PY4E)** specialization on Coursera—with occasional deep dives inspired by **Harvard's *CS50P***.
+Daily Python practice, structured notes, and hands-on exercises following the **University of Michigan's *Python for Everybody* (PY4E)** specialization on Coursera with occasional deep dives inspired by **Harvard's *CS50P***.
 
 ---
 
