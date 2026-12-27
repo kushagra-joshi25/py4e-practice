@@ -1,4 +1,7 @@
-# 🐍 py4e-practice
+<h1>
+  <img src="https://github.com/user-attachments/assets/b116da54-0440-49c1-bc34-d676a3315c13" width="42" height="42" align="absmiddle" alt="py4e-practice logo" />
+  py4e-practice
+</h1>
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebooks-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
