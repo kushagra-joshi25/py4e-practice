@@ -23,13 +23,14 @@ Daily Python practice, structured notes, and hands-on exercises following the **
 
 ## 🗺️ Progress Tracker
 
-| Lesson | Topic | Notebook | Status |
-| :---: | :--- | :--- | :---: |
-| 01 | Intro to Python & Mastering `print()` | `01_intro_and_print.ipynb` | ✅ Done |
-| 02 | Variables, Expressions & Statements | *Coming soon* | ⏳ Next |
-| 03 | Conditional Execution (`if`/`elif`/`else`) | *Coming soon* | ⬜ Planned |
-| 04 | Functions & Scope | *Coming soon* | ⬜ Planned |
-| 05 | Loops & Iterations | *Coming soon* | ⬜ Planned |
+| Chapter | Topic | Key Concepts | Notebook | Status |
+| :---: | :--- | :--- | :--- | :---: |
+| 01 | Intro to Python & Mastering `print()` | Interpreter basics, `print()` 5 arguments, `sep`/`end`, escaping, f-strings, `SyntaxError` | [`Chapter1.ipynb`](./Chapter1.ipynb) | ✅ Done |
+| 02 | Variables, Data Types & Arithmetic | Assignment, PEP 8 naming, `type()`, 7 operators, PEMDAS, `x += 1` vs `x++` | [`Chapter2.ipynb`](./Chapter2.ipynb) | ✅ Done |
+| 03 | User Input, Type Conversion & String Operations | `input()`, `int()`/`float()`/`str()`, string methods, indexing & slicing, f-string formatting | [`Chapter3.ipynb`](./Chapter3.ipynb) | ✅ Done |
+| 04 | Conditional Execution (`if`/`elif`/`else`) | *Coming soon* | — | ⏳ Next |
+| 05 | Functions & Scope | *Coming soon* | — | ⬜ Planned |
+| 06 | Loops & Iterations | *Coming soon* | — | ⬜ Planned |
 
 ---
 
@@ -37,6 +38,7 @@ Daily Python practice, structured notes, and hands-on exercises following the **
 
 ```text
 py4e-practice/
-├── notebooks/      # Google Colab (.ipynb) lesson notebooks & exercises
-├── notes/          # Quick-reference summaries and cheat sheets
+├── Chapter1.ipynb    # Intro to Python & Mastering print()
+├── Chapter2.ipynb    # Variables, Data Types & Arithmetic
+├── Chapter3.ipynb    # User Input, Type Conversion & String Operations
 └── README.md
