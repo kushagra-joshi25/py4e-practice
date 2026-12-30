@@ -29,7 +29,7 @@ Daily Python practice, structured notes, and hands-on exercises following the **
 | 02 | Variables, Data Types & Arithmetic | Assignment, PEP 8 naming, `type()`, 7 operators, PEMDAS, `x += 1` vs `x++` | [`Chapter2.ipynb`](./Chapter2.ipynb) | ✅ Done |
 | 03 | User Input, Type Conversion & String Operations | `input()`, `int()`/`float()`/`str()`, string methods, indexing & slicing, f-string formatting | [`Chapter3.ipynb`](./Chapter3.ipynb) | ✅ Done |
 | 04 | Conditional Execution (`if`/`elif`/`else`) | *Coming soon* | — | ✅ Done |
-| 05 | Functions & Scope | *Coming soon* | — | ⬜ Planned |
+| 05 | Functions & Scope | *Coming soon* | [`Chapter4.ipynb`](./Chapter4.ipynb) | ⬜ Planned |
 | 06 | Loops & Iterations | *Coming soon* | — | ⬜ Planned |
 
 ---
