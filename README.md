@@ -28,7 +28,7 @@ Daily Python practice, structured notes, and hands-on exercises following the **
 | 01 | Intro to Python & Mastering `print()` | Interpreter basics, `print()` 5 arguments, `sep`/`end`, escaping, f-strings, `SyntaxError` | [`Chapter1.ipynb`](./Chapter1.ipynb) | ✅ Done |
 | 02 | Variables, Data Types & Arithmetic | Assignment, PEP 8 naming, `type()`, 7 operators, PEMDAS, `x += 1` vs `x++` | [`Chapter2.ipynb`](./Chapter2.ipynb) | ✅ Done |
 | 03 | User Input, Type Conversion & String Operations | `input()`, `int()`/`float()`/`str()`, string methods, indexing & slicing, f-string formatting | [`Chapter3.ipynb`](./Chapter3.ipynb) | ✅ Done |
-| 04 | Conditional Execution (`if`/`elif`/`else`) | *Coming soon* | — | ⏳ Next |
+| 04 | Conditional Execution (`if`/`elif`/`else`) | *Coming soon* | — | ✅ Done |
 | 05 | Functions & Scope | *Coming soon* | — | ⬜ Planned |
 | 06 | Loops & Iterations | *Coming soon* | — | ⬜ Planned |
 
